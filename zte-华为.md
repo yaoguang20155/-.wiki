@@ -121,3 +121,11 @@ QSPI比SPI好在哪里
 什么是QSPI
 传统SPI:仅使用MOSI（主出从入）和MISO（主入从出）两条数据线，每个时钟周期仅能传输一位数据，属于单行道
 QSPI:引入了IO0到IO3共四条双向数据线，在四线模式下（Quad）,每个时钟周期可以并行传输四位数据，理论带宽直接提升到传统SPI的四倍。此外，部分QSPI还支持DDR(啥UN修改那个数据速率）模式，在时钟的上升沿和下降沿均采样数据，使有效速率再翻倍
+
+LVDS的内部结构
+LVDS(低电压差分信号Low Voltage Differential Signaling)是极低的电压摆幅高速差动传输数据（采用CMOS工艺的低电压差分信号器件）。它使得信号能在差分PCB线对或平衡电缆上以几百Mbps的速率传输（最高3.125Gbps）LVDS是电流模式驱动输出，可以产生很低的噪声和提供非常低的功耗。驱动电流3.5-4mA,所以功耗特别小，单端信号摆幅350mV,共模电压1.2V
+<img width="1283" height="1212" alt="image" src="https://github.com/user-attachments/assets/e4d24816-a378-4bcd-9482-9244d76b9c0c" />
+互联器是连接发送器和接收器的物理通道。差分线需要严格控制阻抗（通常为100omu），从而防止信号反射
+
+
+PCIe
